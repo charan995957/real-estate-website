@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Real Estate Listings</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Dream Homes</h1>
+    <button>Add Listing</button>
+  </header>
+
+  <!-- Search Filters -->
+  <section class="filters">
+    <h2>Search Properties</h2>
+    <input type="text" placeholder="Location">
+    <input type="number" placeholder="Min Price">
+    <input type="number" placeholder="Max Price">
+    <button>Search</button>
+  </section>
+
+  <!-- Property Listings -->
+  <section class="listings">
+    <div class="card">
+      <img src="luxury villa.jpeg" alt="House">
+      <div class="card-content">
+        <h3>Luxury Villa</h3>
+        <p>4 Bed • 3 Bath • 3500 sqft</p>
+        <p class="price">750,000</p>
+        <button class="contact">Contact Agent</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="modern image.jpeg" alt="House">
+      <div class="card-content">
+        <h3>Modern Apartment</h3>
+        <p>2 Bed • 2 Bath • 1200 sqft</p>
+        <p class="price">320,000</p>
+        <button class="contact">Contact Agent</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <img src="cozzy cottage.jpeg" alt="House">
+      <div class="card-content">
+        <h3>Cozy Cottage</h3>
+        <p>3 Bed • 2 Bath • 1500 sqft</p>
+        <p class="price">210,000</p>
+        <button class="contact">Contact Agent</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Add New Listing Form -->
+  <form>
+    <h2>Add New Listing</h2>
+    <input type="text" placeholder="Property Title" required>
+    <textarea placeholder="Description"></textarea>
+    <input type="number" placeholder="Price" required>
+    <input type="file">
+    <button type="submit">Submit</button>
+    <button type="button">Cancel</button>
+  </form>
+
+</body>
+</html>
